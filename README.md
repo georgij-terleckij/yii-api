@@ -10,7 +10,7 @@
 **API эндпоинты:**
 
 **Пользователи:**
-- `POST /users` — регистрация нового пользователя (`username`, `password`, `email`)
+- `POST /auth/register` — регистрация нового пользователя (`username`, `password`, `email`)
 - `POST /auth/login` — авторизация, получение JWT токена
 - `GET /users/{id}` — просмотр профиля (только авторизованные)
 

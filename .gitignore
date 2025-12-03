@@ -1,0 +1,30 @@
+# Composer
+/www/vendor/
+/www/composer.lock
+
+# PHPUnit / Codeception
+/www/tests/_output/
+/www/tests/_data/
+/www/tests/_support/_generated/
+
+# Yii2 runtime and assets
+/www/assets/
+/www/runtime/
+
+# Node / frontend
+/www/node_modules/
+/www/dist/
+/www/build/
+
+# IDE / OS
+/.idea/
+/.vscode/
+*.log
+*.swp
+.DS_Store
+
+# Environment
+/www/.env
+/www/.env.local
+
+
